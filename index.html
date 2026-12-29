@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>PPR – RESEARCH METHODS PRACTICE | Luyện tập PPNCKH</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="app-shell">
+    <!-- Top Header Navigation -->
+    <header class="topbar">
+      <div class="topbar-inner">
+        <button class="brand" id="brand-btn" type="button" title="Về trang chủ">
+          <span class="brand-badge">PPR</span>
+          <span class="brand-text">
+            <strong>RESEARCH METHODS</strong>
+            <small>PRACTICE</small>
+          </span>
+        </button>
+
+        <nav class="main-nav" aria-label="Điều hướng chính">
+          <button class="nav-btn active" data-route="home" type="button">Trang chủ</button>
+          <button class="nav-btn" data-route="mcq" type="button">Trắc nghiệm</button>
+          <button class="nav-btn" data-route="cau9" type="button">Câu 9 – Trích dẫn</button>
+          <button class="nav-btn" data-route="cau10" type="button">Câu 10 – Hồi quy</button>
+        </nav>
+
+        <div class="topbar-actions">
+          <div class="mode-switch" role="group" aria-label="Chế độ học">
+            <button class="mode-btn active" data-mode="practice" type="button">Luyện tập</button>
+            <button class="mode-btn" data-mode="exam" type="button">Thi thử</button>
+          </div>
+          <button class="ai-status-btn" id="ai-status-btn" type="button" title="Trạng thái kết nối AI chấm tự luận">
+            <span class="status-dot dot-pending"></span>
+            <span class="status-label">AI API</span>
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <!-- Main Dynamic View -->
+    <main class="main-container" id="app-main"></main>
+
+    <!-- Footer -->
+    <footer class="app-footer">
+      <div class="footer-inner">
+        <span><strong>PPR – RESEARCH METHODS PRACTICE</strong> · Luyện tập Phương pháp nghiên cứu khoa học trong kinh doanh</span>
+        <span class="footer-meta">Dữ liệu bám sát 100% tài liệu nguồn (29/12/2026) · Lưu tiến độ cục bộ trên trình duyệt</span>
+      </div>
+    </footer>
+  </div>
+
+  <!-- Modal Container -->
+  <div class="modal-backdrop hidden" id="modal-backdrop" role="dialog" aria-modal="true">
+    <div class="modal-card" id="modal-card">
+      <div class="modal-header">
+        <h3 id="modal-title">Thông tin</h3>
+        <button class="modal-close" id="modal-close" type="button" aria-label="Đóng">×</button>
+      </div>
+      <div class="modal-body" id="modal-body"></div>
+    </div>
+  </div>
+
+  <!-- Toast Notification -->
+  <div class="toast hidden" id="toast" role="status" aria-live="polite"></div>
+
+  <!-- Data Banks (Classic scripts for file:// + http:// compatibility) -->
+  <script src="data/meta.js"></script>
+  <script src="data/mcq-bank.js"></script>
+  <script src="data/cau9-bank.js"></script>
+  <script src="data/cau10-bank.js"></script>
+
+  <!-- Core Modules -->
+  <script src="js/storage.js"></script>
+  <script src="js/diagrams.js"></script>
+  <script src="js/ui-helpers.js"></script>
+  <script src="js/graders/cau9-grader.js"></script>
+  <script src="js/graders/ai-client.js"></script>
+
+  <!-- Views -->
+  <script src="js/views/home.js"></script>
+  <script src="js/views/mcq.js"></script>
+  <script src="js/views/cau9.js"></script>
+  <script src="js/views/cau10.js"></script>
+
+  <!-- App Bootstrap -->
+  <script src="js/app.js"></script>
+</body>
+</html>
