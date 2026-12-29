@@ -7,7 +7,7 @@
 window.PPR = window.PPR || {};
 
 window.PPR.META = {
-  siteName: "PPR – RESEARCH METHODS PRACTICE",
+  siteName: "PPNCKH",
   siteSubtitle: "Luyện tập Phương pháp nghiên cứu khoa học trong kinh doanh.",
   sourceDate: "29/12/2026",
   version: "1.0.0",
